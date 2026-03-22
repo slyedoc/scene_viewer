@@ -1,0 +1,16 @@
+[package]
+name = "scene_viewer"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "scene_viewer"
+path = "src/main.rs"
+
+[dependencies]
+bevy = { git = "https://github.com/bevyengine/bevy.git", features = [
+    "bevy_gltf",
+    "free_camera",
+    "gltf_animation",
+] }
+argh = "0.1.12"

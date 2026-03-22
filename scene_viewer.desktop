@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Scene Viewer
+Comment=Bevy glTF/GLB viewer
+Exec=scene_viewer %f
+Type=Application
+Categories=Graphics;3DGraphics;
+MimeType=model/gltf-binary;model/gltf+json;
+NoDisplay=true
